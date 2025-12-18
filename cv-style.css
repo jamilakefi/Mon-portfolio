@@ -1,0 +1,220 @@
+* {
+    margin: 0;/* -bech tafasa5 el marge par defaut- */
+    padding: 0;/* -bech tfasa5 el espacement interne par defaut- */
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif; /* -ktibet e site- */
+
+}
+
+body {
+    background-color: #FFF7F2;
+    color: #333;
+    line-height: 1.7; /* -ktibet e site- */
+}
+header {
+    background-color: #FDECEF;
+    padding: 20px 0;
+    border-bottom: 2px solid #C2183F40;
+    box-shadow: 0 4px 10px #C2183F26;
+}
+
+.entete {
+    display: flex; /* Permet d’aligner les éléments horizontalement */
+    justify-content: space-between; /*T5ali espace kbir bin 2 element*/
+    align-items: center; /* centre verticalement */
+    padding: 0 50px;
+    max-width: 1700px;
+    margin:0 auto; /* Centre le bloc horizontalement */
+}
+
+.entete-left h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 250%;
+    font-weight: 700;
+    color: #C2183F;
+}
+
+.entete-right a {
+    font-size: 140%;
+    text-decoration: none;
+    margin-left: 20px;
+    color: #333;
+    font-weight: 500;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s; /* wa9t e transition ili bech nesta3maleha ba3d m3a el hover */
+    display: inline-flex; /* Aligne logo + texte */
+    align-items: center;
+}
+
+.entete-right a i {
+    margin-right: 8px;
+    color: #C2183F;
+    transition: 0.3s;
+}
+
+.entete-right a:hover { /* hover ya3ni ki tet3ada e souris tsir transformation */
+    color: #C2183F;
+    border-bottom: 2px solid #C2183F;
+}
+
+.entete-right a:hover i {
+    transform: rotate(-10deg) scale(1.2); /*logo acceuil et contact ydouro -10 degrés w yekber 20% par rapport el initial (1.2) */
+}
+
+#bloc-1 {
+    background-color: #F8DDE1;
+    display: flex; /* Image + texte alignés horizontalement */
+    align-items: center;
+    justify-content: center;
+    gap: 50px; /* Espace entre photo et texte */
+    padding: 50px;
+}
+
+section img {
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    object-fit: cover; /* taswira bech tji mwasta fel dawira */
+    border: 4px solid #FFF7F2;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+    transition: 0.4s;
+}
+
+section img:hover {
+    transform: scale(1.03); /* taswira tekber chwaya ki tet3ada 3leha e souris */
+}
+
+#resume h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 330%;
+    color: #C2183F;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+#resume h4 {
+    font-size: 120%;
+    font-weight: 400;
+    color: #444;
+}
+
+#bloc-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /*2 colonne 9ad 9ad (1 fraction)*/
+    gap: 30px;
+    padding: 40px 60px;
+    max-width: 1700px;
+    margin: 0 auto;
+}
+
+#bloc-2 > div {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07); /*dhol chwaya wra el div*/
+    transition: 0.3s;
+}
+
+#bloc-2 > div:hover {
+    transform: translateY(-4px); /*t7arek chwaya el div*/
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.12);
+    border-left: 5px solid #C2183F;
+}
+
+.detail h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 190%;
+    color: #C2183F;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+ul {
+    margin-left: 18px;
+}
+
+ul li, p {
+    padding: 8px 0;
+}
+#social {
+    text-align: center;
+    margin: 40px 0;
+}
+
+#social a {
+    font-size: 32px;
+    margin: 0 15px;
+    color: #C2183F;
+    transition: 0.3s;
+}
+
+#social a:hover {
+    color: #8A0F2C;
+    transform: scale(1.2);
+}
+
+.highlight {
+    color: #C2183F;
+    font-weight: 600;
+}
+
+.titre-apropos {
+    text-align: center;
+    padding: 80px 20px 40px;
+}
+
+.titre-apropos h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 380%;
+    color: #C2183F;
+    text-shadow: 2px 3px 10px rgba(194, 24, 63, 0.25);
+}
+
+.soustitre-apropos {
+    font-size: 140%;
+    color: #444;
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 30px 80px 80px;
+}
+
+.contenu {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.contenu:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.14);
+    border-left: 6px solid #C2183F;
+}
+
+.contenu h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 220%;
+    margin-bottom: 12px;
+    color: #C2183F;
+}
+
+.contenu p {
+    line-height: 1.8;
+    font-size: 115%;
+}
+
+footer {
+    background: #FDECEF;
+    padding: 20px;
+    text-align: center;
+    font-size: 110%;
+    color: #C2183F;
+}
